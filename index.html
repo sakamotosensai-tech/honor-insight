@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>رصد الملك</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%237475ed%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 fill=%22white%22>R</text></svg>" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <button class="brand" aria-label="الرئيسية">
+          <span class="brand-mark">R</span>
+          <span class="brand-name">رصد الملك</span>
+        </button>
+        <nav class="nav-list" aria-label="التنقل الرئيسي">
+          <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span><span>نظرة عامة</span></button>
+          <button class="nav-item" data-view="battles"><span class="nav-icon">◫</span><span>المباريات</span></button>
+          <button class="nav-item" data-view="heroes"><span class="nav-icon">♙</span><span>الأبطال</span></button>
+          <button class="nav-item" data-view="build"><span class="nav-icon">⚒</span><span>البناء المقترح</span></button>
+          <button class="nav-item" data-view="team"><span class="nav-icon">◎</span><span>الفريق</span></button>
+        </nav>
+        <div class="sidebar-footer">
+          <button class="nav-item"><span class="nav-icon">⚙</span><span>الإعدادات</span></button>
+          <div class="profile"><div class="avatar">س</div><div><strong>سيف النور</strong><small>مستوى 42</small></div><button class="more" aria-label="المزيد">•••</button></div>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <div><p class="eyebrow">الاشتراك الحالي</p><h1>مرحبًا، سيف</h1></div>
+          <div class="top-actions"><button class="search-button" aria-label="البحث">⌕</button><button class="notification-button" aria-label="الإشعارات"><span>♢</span><i></i></button><button class="primary-button" id="analyzeButton"><span>＋</span>تحليل مباراة</button></div>
+        </header>
+        <section class="summary-grid" aria-label="ملخص الأداء">
+          <article class="stat-card"><div class="stat-head"><span class="stat-icon cyan">◎</span><small>معدل الفوز</small></div><strong class="stat-value">64<span>%</span></strong><div class="trend positive">↑ 8.2% <span>هذا الأسبوع</span></div></article>
+          <article class="stat-card"><div class="stat-head"><span class="stat-icon gold">★</span><small>نقاط الإتقان</small></div><strong class="stat-value">1840</strong><div class="trend positive">↑ 240 <span>نقطة جديدة</span></div></article>
+          <article class="stat-card"><div class="stat-head"><span class="stat-icon purple">▥</span><small>متوسط KDA</small></div><strong class="stat-value">4.8</strong><div class="trend positive">↑ 0.6 <span>تحسن ملحوظ</span></div></article>
+          <article class="stat-card"><div class="stat-head"><span class="stat-icon coral">♨</span><small>سلسلة الانتصارات</small></div><strong class="stat-value">7</strong><div class="trend neutral">🔥 <span>أقوى سلسلة لك</span></div></article>
+        </section>
+        <section class="dashboard-grid">
+          <article class="panel performance-panel"><div class="panel-header"><div><p class="eyebrow">الأداء الأسبوعي</p><h2>تحسن مستمر</h2></div><button class="period-button">آخر 7 أيام⌄</button></div>
+            <div class="chart" aria-label="رسم بياني للأداء"><div class="chart-lines"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><div class="chart-area"><div class="grid-lines"></div><svg viewBox="0 0 700 220" role="img" aria-label="منحنى الأداء"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7d7cf6" stop-opacity=".42"/><stop offset="100%" stop-color="#7d7cf6" stop-opacity="0"/></linearGradient></defs><path class="chart-fill" d="M0 170 C70 155 95 145 130 150 C190 158 205 105 260 115 C320 125 340 92 400 82 C470 72 500 105 560 70 C620 38 650 50 700 28 L700 220 L0 220 Z"/><path class="chart-line" d="M0 170 C70 155 95 145 130 150 C190 158 205 105 260 115 C320 125 340 92 400 82 C470 72 500 105 560 70 C620 38 650 50 700 28"/><circle cx="400" cy="82" r="7" class="chart-dot"/></svg><div class="chart-tooltip"><small>الخميس</small><strong>82</strong></div><div class="chart-days"><span>السبت</span><span>الأحد</span><span>الاثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span></div></div></div>
+          </article>
+          <article class="panel insight-panel"><div class="panel-header"><div><p class="eyebrow">تحليل ذكي</p><h2>أبرز التحسينات</h2></div><span class="ai-badge">AI</span></div><div class="insight-list">
+            <button class="insight-item"><span class="insight-number cyan">1</span><div><strong>موقعك في الفريق تحسن</strong><p>تحسنت حركة دعم الزملاء بنسبة 18%</p></div><span>‹</span></button>
+            <button class="insight-item"><span class="insight-number coral">2</span><div><strong>خطأ متكرر عند المدى المتوسط</strong><p>ابقَ خلف الحائط عند الاشتباك الجماعي</p></div><span>‹</span></button>
+            <button class="insight-item"><span class="insight-number gold">3</span><div><strong>بطل موصى به لهذه السلسلة</strong><p>معدل الفوز المتوقع 71%</p></div><span>‹</span></button>
+          </div></article>
+        </section>
+        <section class="bottom-grid">
+          <article class="panel matches-panel"><div class="panel-header"><div><p class="eyebrow">الأحدث</p><h2>المباريات الأخيرة</h2></div><button class="text-button">عرض الكل ←</button></div><div class="matches-list">
+            <div class="match-row victory"><div class="hero-avatar hero-one">ن</div><div class="match-info"><strong>انتصار</strong><small>مرتبة • 12 دقيقة</small></div><div class="kda"><strong>12 / 3 / 16</strong><small>KDA 9.3</small></div><span class="duration">منذ ساعتين</span></div>
+            <div class="match-row defeat"><div class="hero-avatar hero-two">م</div><div class="match-info"><strong>هزيمة</strong><small>مرتبة • 18 دقيقة</small></div><div class="kda"><strong>8 / 6 / 9</strong><small>KDA 2.8</small></div><span class="duration">أمس</span></div>
+            <div class="match-row victory"><div class="hero-avatar hero-three">أ</div><div class="match-info"><strong>انتصار</strong><small>عادية • 15 دقيقة</small></div><div class="kda"><strong>15 / 4 / 11</strong><small>KDA 6.5</small></div><span class="duration">أمس</span></div>
+          </div></article>
+          <article class="panel hero-panel"><div class="panel-header"><div><p class="eyebrow">الأكثر إتقانًا</p><h2>بطل الأسبوع</h2></div><button class="more">•••</button></div><div class="featured-hero"><div class="hero-portrait"><div class="portrait-ring"><span>ن</span></div></div><div class="hero-details"><h3>نورو</h3><p>داعم • منطقة الدعم</p><div class="mastery"><span>68% فوز</span><div><i style="width:68%"></i></div></div></div></div></article>
+        </section>
+      </main>
+    </div>
+    <div class="toast" id="toast"><span>✓</span>تم بدء تحضير تحليل المباراة</div>
+    <script src="./script.js"></script>
+  </body>
+</html>
